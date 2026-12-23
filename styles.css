@@ -352,23 +352,80 @@ svg {
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
-  padding: 24px;
+  overflow: hidden;
   box-shadow: var(--shadow);
 }
 
-.avatar-placeholder {
-  width: 60px;
-  height: 60px;
-  border-radius: 16px;
-  background: linear-gradient(135deg, var(--accent-soft), #dbeafe);
-  color: var(--accent-dark);
-  font-weight: 700;
-  font-size: 1.25rem;
+.doctor-photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 3.2;
+  background: #edf2f7;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.doctor-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 18%;
+}
+
+.hero-card-body {
+  padding: 20px 24px 24px;
+}
+
+.subtle-text {
+  color: var(--ink-soft);
+  font-weight: 400;
+}
+
+.affiliations-box {
+  margin-top: 22px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.affiliations-box h3 {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.chip-group {
   display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip {
+  display: inline-flex;
   align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 0.82rem;
+  font-weight: 500;
   border: 1px solid #cce7e2;
+}
+
+.profile-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.profile-links a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.profile-links a:hover {
+  text-decoration: underline;
 }
 
 .hero-card h2 {
